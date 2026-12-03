@@ -162,6 +162,7 @@ https://economictimes.indiatimes.com/markets/commodities/news/gold-dips-ahead-of
 https://economictimes.indiatimes.com/markets/commodities/news/gold-drops-3-as-feds-warsh-comments-lift-rate-hike-bets/articleshow/133603651.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-drops-as-strong-us-payrolls-boost-dollar-yields/articleshow/135626183.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-drops-more-than-1-as-rising-middle-east-tensions-add-to-rate-hike-fears/articleshow/132368603.cms
+https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-after-rally-as-focus-shifts-to-us-payrolls-report/articleshow/136397270.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-firm-dollar-fed-hike-bets-weigh/articleshow/136311265.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-robust-us-payrolls-boost-rate-hike-bets-inflation-data-in-focus/articleshow/133861644.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-eases-as-stronger-dollar-weighs-fed-meeting-in-focus/articleshow/135222653.cms
@@ -473,6 +474,7 @@ https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-nearly-
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-faces-pressure-as-rbi-defends-95-45-against-dollar-amid-rising-crude-oil-prices/articleshow/133284217.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-to-95-11-vs-us-dollar-as-west-asia-tensions-drive-oil-fears/articleshow/133971268.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-finds-its-footing-as-oil-worries-cool-traders-watch-flow-momentum/articleshow/135569527.cms
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-one-month-closing-high-as-oil-slide-outweighs-rbi-pause/articleshow/132916592.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-two-month-low-oil-prices-remain-focal-point/articleshow/132513954.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-languishes-at-two-month-lows-as-supply-worries-raise-oil-prices/articleshow/132556126.cms
@@ -523,6 +525,7 @@ https://economictimes.indiatimes.com/markets/forex/rupee-hits-two-month-low-brea
 https://economictimes.indiatimes.com/markets/forex/rupee-jumps-177-paise-in-2-days-against-dollar-after-rbis-strong-defence-before-rs-97-goal-post-what-lies-ahead/articleshow/134910145.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-languishes-at-six-week-low-ahead-of-fed-outcome-rbi-limits-losses/articleshow/134284941.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-retreats-goldman-calls-it-a-port-of-stability-in-ai-storm/articleshow/136092977.cms
+https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-rises-as-oil-slips-from-six-month-high/articleshow/135517334.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-sees-sharpest-weekly-drop-in-four-months-on-oil-worries/articleshow/134061408.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-slips-as-dollar-gets-fed-hike-expectations-tailwind/articleshow/134434559.cms
@@ -2908,6 +2911,7 @@ https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-
 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-mixed-ahead-of-nvidia-results-oil-prices-slide/articleshow/133526965.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-mixed-as-oil-rally-ai-concerns-weigh-on-sentiment/articleshow/135103506.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-oil-rises-after-attacks/articleshow/133857975.cms
+https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-post-modest-gains-oil-advances/articleshow/136396125.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rally-after-us-tech-surge-oil-slump/articleshow/135696042.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-fed-rate-hike-bets-ease/articleshow/133749050.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-rise-as-rate-hike-bets-ease-oil-dips/articleshow/133195500.cms
@@ -2972,8 +2976,10 @@ https://economictimes.indiatimes.com/markets/us-stocks/news/moderna-stock-sellof
 https://economictimes.indiatimes.com/markets/us-stocks/news/morgan-stanley-beats-profit-estimates-on-dealmaking-boost-strong-trading/articleshow/132416647.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-ceo-flags-ipo-slowdown-amid-market-volatility/articleshow/135139313.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-futures-slip-with-nvidia-woes-anthropic-ipo-in-focus/articleshow/135711347.cms
+https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-tops-profit-estimates-on-high-profile-listings-robust-data-revenue/articleshow/132585994.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-boardroom-turmoil-whats-happening-to-jensen-huang/videoshow/135769095.cms
+https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-has-worst-week-since-trump-tariff-selloff-as-huang-exits/articleshow/135822623.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/nvidias-share-of-china-ai-chip-market-falls-to-34-as-huawei-gains-ground/articleshow/134911589.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/ny-fed-survey-finds-highest-credit-application-rate-in-nearly-five-years/articleshow/132519402.cms
@@ -3635,6 +3641,7 @@ https://www.livemint.com/market/commodities/gold-silver-rates-today-mcx-gold-reb
 https://www.livemint.com/market/commodities/gold-silver-rates-today-on-an-uptrend-which-one-to-buy-for-whopping-returns-11786350996700.html
 https://www.livemint.com/market/commodities/gold-silver-trade-in-a-range-on-mcx-amid-a-rise-in-us-dollar-bond-yields-ahead-of-us-fed-policy-outcome-11789442832425.html
 https://www.livemint.com/market/commodities/gold-vs-silver-precious-metals-prices-crashed-and-rebounded-which-of-them-could-deliver-better-returns-in-2027-11795767982019.html
+https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-can-offer-better-rate-returns-to-investors-tata-mutual-fund-suggests-this-strategy-11796207268672.html
 https://www.livemint.com/market/commodities/gold-vs-silver-prices-which-one-is-overvalued-which-one-remains-relatively-cheaper-explained-in-current-market-trends-11788956496086.html
 https://www.livemint.com/market/commodities/gold-vs-silver-vs-copper-vs-platinum-which-metal-could-deliver-the-biggest-returns-in-samvat-2083-11794232375711.html
 https://www.livemint.com/market/commodities/gold-vs-silver-vs-platinum-which-metal-saw-biggest-rally-since-last-dussehra-experts-explain-outlook-11792142307625.html
@@ -3714,6 +3721,7 @@ https://www.livemint.com/market/dollar-rises-as-intensifying-iran-war-lifts-rate
 https://www.livemint.com/market/dollar-trades-near-7-month-low-against-yen-as-oil-settles-above-100-11788985799649.html
 https://www.livemint.com/market/dollar-weaker-as-fed-fueled-rally-stalls-lower-us-yields-help-yen-11795205355081.html
 https://www.livemint.com/market/dollar-wraps-best-month-since-march-on-fed-s-inflation-fight-11790803060581.html
+https://www.livemint.com/market/drug-rehab-chain-eyes-muni-market-for-616-million-deal-11796256232293.html
 https://www.livemint.com/market/eibs-calvino-says-us-turmoil-is-driving-capital-to-europe-11794262213745.html
 https://www.livemint.com/market/elevate-campuses-ipo-student-housing-school-assets-debt-growth-11790055496808.html
 https://www.livemint.com/market/eli-lilly-backed-scribe-therapeutics-climbs-67-after-raising-128-7-million-in-an-upsized-ipo-11784911559532.html
@@ -3768,6 +3776,7 @@ https://www.livemint.com/market/gold-falls-nearly-3-as-cpi-tops-forecasts-liftin
 https://www.livemint.com/market/gold-falls-to-two-week-low-as-rising-treasury-yields-dollar-weigh-11788288241495.html
 https://www.livemint.com/market/gold-firms-to-two-week-peak-on-softer-dollar-fed-outlook-in-focus-11784746068707.html
 https://www.livemint.com/market/gold-gains-as-october-fed-rate-hike-prospects-fade-11791166334138.html
+https://www.livemint.com/market/gold-gains-as-soft-us-jobs-data-eases-higher-for-longer-rates-outlook-11796239720859.html
 https://www.livemint.com/market/gold-hits-one-week-high-heads-for-weekly-gain-on-bargainhunting-11791575483915.html
 https://www.livemint.com/market/gold-hits-over-three-month-high-ahead-of-us-inflation-data-fed-chair-speech-11787532550012.html
 https://www.livemint.com/market/gold-hits-seven-week-high-as-weak-us-jobs-data-dents-rate-hike-bets-11786129243519.html
@@ -3827,6 +3836,7 @@ https://www.livemint.com/market/goldman-forecasts-gold-to-take-two-years-to-reca
 https://www.livemint.com/market/goldman-sachs-predicts-sizeable-surplus-for-oil-market-in-2027-11794801634263.html
 https://www.livemint.com/market/goldman-says-high-yield-debt-deluge-overwhelming-investors-11790627459317.html
 https://www.livemint.com/market/goldman-says-markets-too-hawkish-on-betting-fed-will-hike-rates-11786940446270.html
+https://www.livemint.com/market/goldman-sees-a-higher-bar-for-risk-taking-across-markets-in-2027-11796245694334.html
 https://www.livemint.com/market/goldman-sees-china-oil-imports-staying-subdued-in-fourth-quarter-11790131198162.html
 https://www.livemint.com/market/goldmans-moe-sees-80-upside-for-korean-stocks-on-memory-boom-11788738918997.html
 https://www.livemint.com/market/goldmans-new-ai-trade-buy-spacex-chip-debt-sell-data-centers-11796163580526.html
@@ -3977,6 +3987,7 @@ https://www.livemint.com/market/ipo/dhoot-transmission-ipo-gmp-dhoot-transmissio
 https://www.livemint.com/market/ipo/dhoot-transmission-ipo-price-band-set-at-rs-829-871-per-share-check-key-dates-issue-details-11785811383472.html
 https://www.livemint.com/market/ipo/eaaa-india-alternatives-ipo-gmp-flat-on-day-3-issue-booked-1-01x-so-far-should-you-apply-to-edelweiss-financial-arm-11793168053962.html
 https://www.livemint.com/market/ipo/eaaa-india-alternatives-ipo-review-price-band-valuation-financials-11792899549025.html
+https://www.livemint.com/market/ipo/encube-ethicals-ipo-ace-investors-rk-damani-amansa-enam-tarun-jain-invests-170-cr-in-pre-ipo-round-details-here-11796199096104.html
 https://www.livemint.com/market/ipo/esds-software-solution-ipo-allotment-in-focus-today-gmp-hints-59-listing-pop-6-steps-to-check-status-11788309724920.html
 https://www.livemint.com/market/ipo/esds-software-solution-ipo-day-1-live-gmp-hints-76-listing-pop-apply-or-not-11787884416555.html
 https://www.livemint.com/market/ipo/esds-software-solution-ipo-day-2-issue-subscribed-2-10x-so-far-gmp-signals-78-listing-pop-should-you-apply-11788143969839.html
@@ -4417,6 +4428,7 @@ https://www.livemint.com/market/ipo/upcoming-ipo-kian-m-export-files-drhp-with-s
 https://www.livemint.com/market/ipo/upcoming-ipo-mk-sons-fine-jewels-rs-275-cr-opening-next-week-company-profile-key-dates-share-price-band-and-more-11792858838153.html
 https://www.livemint.com/market/ipo/upcoming-ipo-muthoot-fincorp-files-drhp-with-sebi-to-raise-3-000-crore-through-the-ipo-route-11786609848563.html
 https://www.livemint.com/market/ipo/upcoming-ipo-swara-baby-products-public-offering-date-price-band-fundraising-and-other-key-things-to-know-11795801446389.html
+https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html
 https://www.livemint.com/market/ipo/upcoming-ipo-xtranet-technologies-ipo-to-hit-dalal-street-on-23-july-gmp-hints-20-listing-pop-should-you-buy-11784613873339.html
 https://www.livemint.com/market/ipo/upcoming-ipos-ardee-industries-ipo-technocraft-ventures-ipo-among-new-issues-to-open-next-week-check-full-list-11785655325854.html
 https://www.livemint.com/market/ipo/upcoming-ipos-gmp-comparison-nse-ipo-ss-retail-ipo-to-hero-motors-ipo-grey-market-winner-is-11789348906997.html
@@ -4510,6 +4522,7 @@ https://www.livemint.com/market/mideast-crude-oil-flows-hit-98-of-pre-war-level-
 https://www.livemint.com/market/moneyview-shares-are-up-58-from-ipo-price-jump-4-today-after-bofa-coverage-what-it-said-check-price-target-11794377585073.html
 https://www.livemint.com/market/mopshop-distribution-ipo-day-1-issue-booked-29-so-far-check-gmp-issue-details-11787121388613.html
 https://www.livemint.com/market/msci-freezes-turkey-indexes-as-fund-turmoil-fuels-scrutiny-11792116096964.html
+https://www.livemint.com/market/msedcl-ipo-maharashtra-state-electricity-distributor-files-papers-for-rs-10-000-crore-public-issue-11796232963205.html
 https://www.livemint.com/market/multibagger-union-bank-of-india-shares-up-300-in-5-years-can-rally-accelerate-after-q2-results-what-systematix-say-11792490511697.html
 https://www.livemint.com/market/nasdaq-100-enters-correction-as-megacap-results-amplify-ai-fears-11793658450748.html
 https://www.livemint.com/market/new-closing-auction-sparks-rare-nifty-sensex-split-amid-low-participation-11785769915392.html
@@ -4570,6 +4583,7 @@ https://www.livemint.com/market/oil-up-1-as-iran-official-says-country-will-keep
 https://www.livemint.com/market/opec-sticks-with-plan-to-keep-oil-output-quotas-unchanged-11788696280747.html
 https://www.livemint.com/market/over-100-returns-in-6-months-now-stock-split-check-record-date-ration-old-and-new-face-value-11791193001223.html
 https://www.livemint.com/market/paytm-shares-dip-for-seventh-straight-session-time-to-buy-after-q1-results-11784696517061.html
+https://www.livemint.com/market/paytm-stake-sale-vijay-shekhar-sharma-resilient-to-offload-1-98-per-cent-in-block-deal-antfin-continues-to-pare-exposure-11796217367047.html
 https://www.livemint.com/market/pboc-anchors-yuan-with-stable-fix-as-volatility-jumps-after-apec-11795338291477.html
 https://www.livemint.com/market/prasol-chemicals-ipo-price-band-set-at-rs-643-rs-676-per-share-check-key-dates-issue-details-11788414581560.html
 https://www.livemint.com/market/pulse-of-the-street-eight-week-slide-ends-but-oil-and-earnings-test-recovery-11791551805305.html
@@ -4599,6 +4613,7 @@ https://www.livemint.com/market/shein-ipo-value-to-fall-short-of-30-billion-targ
 https://www.livemint.com/market/singapore-stocks-record-run-gets-goldilocks-boost-from-growth-11786753879545.html
 https://www.livemint.com/market/south-korean-shares-turn-higher-on-dip-buying-after-strong-exports-11793587980784.html
 https://www.livemint.com/market/soybeans-corn-rally-after-usda-pegs-us-harvest-stocks-below-expectations-11794336087036.html
+https://www.livemint.com/market/spacex-anthropic-mega-ipos-usher-in-rise-of-retail-investors-11796241562592.html
 https://www.livemint.com/market/spacex-shares-gain-35-after-lock-up-expiry-climb-back-above-ipo-price-11786621043001.html
 https://www.livemint.com/market/stock-market-news/10year-treasury-yield-hits-highest-level-since-2023-as-us-federal-reserve-decision-looms-11789400968499.html
 https://www.livemint.com/market/stock-market-news/10year-treasury-yield-hits-highest-level-since-late-2023-as-oil-price-lifts-us-fed-rate-hike-bets-11788347411111.html
@@ -5090,6 +5105,7 @@ https://www.livemint.com/market/stock-market-news/gold-price-crashes-over-rs-38-
 https://www.livemint.com/market/stock-market-news/gold-price-extends-gains-despite-us-fed-rate-hike-should-investors-chase-the-rally-key-outlook-explained-11789727563285.html
 https://www.livemint.com/market/stock-market-news/gold-price-outlook-mcx-gold-slips-for-the-week-as-us-fed-rate-hike-bets-rise-what-s-next-for-the-yellow-metal-11790354545598.html
 https://www.livemint.com/market/stock-market-news/gold-price-prediction-after-20-crash-gold-may-rise-20-25-by-dhanteras-2027-check-price-forecast-buy-or-wait-11793874721471.html
+https://www.livemint.com/market/stock-market-news/gold-price-prediction-how-us-fed-fomc-meeting-outcome-will-impact-precious-metal-rates-right-time-to-buy-now-11796222058625.html
 https://www.livemint.com/market/stock-market-news/gold-prices-drop-over-2-slide-to-2-month-low-as-treasury-yields-us-dollar-climb-11791396712994.html
 https://www.livemint.com/market/stock-market-news/gold-prices-near-1-year-low-silver-slides-as-dollar-hits-19-month-high-should-you-buy-before-wedding-season-or-wait-11794882191547.html
 https://www.livemint.com/market/stock-market-news/gold-prices-rally-forecast-central-bank-buying-standard-chartered-5000-target-11789190493786.html
@@ -5272,6 +5288,7 @@ https://www.livemint.com/market/stock-market-news/ipo-gmp-race-reliance-jio-plat
 https://www.livemint.com/market/stock-market-news/ipo-gmps-compared-shah-investors-home-ipo-vs-srit-india-ipo-which-one-is-winning-in-grey-market-11790746770897.html
 https://www.livemint.com/market/stock-market-news/ipo-listing-this-robotics-firms-shares-jump-83-in-exchange-debut-3-indian-stocks-to-watch-returns-other-details-11794476907037.html
 https://www.livemint.com/market/stock-market-news/ipo-listings-share-price-today-tonbo-imaging-vs-zetwerk-vs-bonfiglioli-vs-sahajanand-who-won-debut-race-on-nse-bse-11792733810920.html
+https://www.livemint.com/market/stock-market-news/ipo-lock-in-expiry-esds-purple-style-rentomojo-and-more-anchor-lock-ins-ends-for-these-18-stocks-by-dec-15-list-11796205724260.html
 https://www.livemint.com/market/stock-market-news/ipo-subscription-status-comparison-reliance-jio-ipo-vs-hyundai-ipo-vs-nse-ipo-who-won-the-race-11792769886858.html
 https://www.livemint.com/market/stock-market-news/ipo-subscription-status-comparison-reliance-jio-platforms-vs-paras-healthcare-ipo-who-is-leading-11792588404780.html
 https://www.livemint.com/market/stock-market-news/ipo-tracker-19-stocks-debut-this-week-raise-rs-7-550-crore-despite-market-volatility-11789751470266.html
@@ -5557,6 +5574,7 @@ https://www.livemint.com/market/stock-market-news/nuvoco-vistas-share-price-rall
 https://www.livemint.com/market/stock-market-news/nvidia-in-crisis-china-spy-allegations-fbi-probe-shares-crash-more-key-things-investors-should-know-still-a-buy-11794309541206.html
 https://www.livemint.com/market/stock-market-news/nvidia-micron-sk-hynix-shares-slump-up-to-5-as-chinas-cxmt-steps-up-challenge-to-global-chipmakers-what-it-means-11791819024051.html
 https://www.livemint.com/market/stock-market-news/nvidia-q2-results-share-price-up-11-ytd-is-it-a-stock-to-buy-after-earnings-and-amid-ai-boom-11787814177405.html
+https://www.livemint.com/market/stock-market-news/nvidia-share-price-slips-3-what-ceo-jensen-huang-said-about-chips-diverted-to-china-11796262260070.html
 https://www.livemint.com/market/stock-market-news/nvidia-shares-drop-nearly-6-in-pre-market-as-alleged-china-spy-links-put-jensen-huang-under-board-scrutiny-11794222872171.html
 https://www.livemint.com/market/stock-market-news/nvidia-shares-gain-3-in-premarket-after-q3-results-upbeat-forecast-top-estimates-is-the-ai-rally-back-on-track-11795005376675.html
 https://www.livemint.com/market/stock-market-news/nvidia-shares-recover-4-5-after-steep-sell-off-china-spy-probe-and-november-17-earnings-to-test-investor-confidence-11794413606492.html
@@ -5681,6 +5699,7 @@ https://www.livemint.com/market/stock-market-news/rain-industries-share-price-pe
 https://www.livemint.com/market/stock-market-news/rajesh-power-shares-up-12-in-one-month-will-rally-continue-as-order-book-expands-35-after-rs-1629-crore-mega-order-11793862935569.html
 https://www.livemint.com/market/stock-market-news/ramkrishna-forgings-shares-jump-10-after-q2-results-surge-35-in-2026-is-more-upside-ahead-key-levels-to-watch-11793601116307.html
 https://www.livemint.com/market/stock-market-news/raymond-share-price-defence-stock-falls-over-3-after-hitting-52-week-high-soars-214-in-6-months-11790147096265.html
+https://www.livemint.com/market/stock-market-news/raymond-vs-ptc-industries-both-aerospace-stocks-show-resilience-against-market-crash-which-defence-stock-to-buy-11796206354351.html
 https://www.livemint.com/market/stock-market-news/rays-of-belief-ipo-listing-date-tomorrow-heres-what-gmp-signals-ahead-of-debut-11788767735166.html
 https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-to-q1-results-fy27-us-iran-war-top-five-triggers-that-may-dictate-the-indian-stock-market-this-week-11785629941417.html
 https://www.livemint.com/market/stock-market-news/rbis-25-bps-repo-rate-hike-experts-see-more-right-time-to-sell-stocks-and-buy-government-backed-bonds-11791448514882.html
