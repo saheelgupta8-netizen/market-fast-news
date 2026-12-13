@@ -1000,6 +1000,7 @@ https://economictimes.indiatimes.com/markets/ipos/fpos/moneyview-ipo-day-3-gmp-s
 https://economictimes.indiatimes.com/markets/ipos/fpos/moneyview-ipo-enters-day-2-subscription-reaches-1-4x-gmp-signals-38-potential-listing-gain-should-you-bid/articleshow/134473917.cms
 https://economictimes.indiatimes.com/markets/ipos/fpos/moneyview-ipo-opens-today-gmp-signals-32-listing-gains-should-you-subscribe/articleshow/134449766.cms
 https://economictimes.indiatimes.com/markets/ipos/fpos/mp-steel-files-ipo-papers-plans-rs-95-crore-fresh-issue-23-07-lakh-share-ofs/articleshow/133460038.cms
+https://economictimes.indiatimes.com/markets/ipos/fpos/msedcl-ipo-may-usher-in-new-phase-for-state-owned-power-utilities-in-capital-markets-experts/articleshow/136695207.cms
 https://economictimes.indiatimes.com/markets/ipos/fpos/multibagger-ipos-of-2026-these-3-stocks-have-fattened-investors-portfolios-do-you-own-any/articleshow/133316208.cms
 https://economictimes.indiatimes.com/markets/ipos/fpos/muthoot-fincorp-appoints-four-lead-managers-for-ipo/articleshow/133167422.cms
 https://economictimes.indiatimes.com/markets/ipos/fpos/muthoot-fincorp-files-draft-papers-for-rs-3000-cr-ipo-to-boost-capital-base/articleshow/133198045.cms
@@ -1656,6 +1657,8 @@ https://economictimes.indiatimes.com/markets/stocks/news/adani-green-shares-tumb
 https://economictimes.indiatimes.com/markets/stocks/news/adani-greens-debt-maths-why-leverage-may-fall-below-4x-as-capex-cycle-matures/articleshow/135256023.cms
 https://economictimes.indiatimes.com/markets/stocks/news/adani-group-entities-swap-86-lakh-shares-of-adani-enterprises-in-rs-2498-cr-block-deal/articleshow/134488246.cms
 https://economictimes.indiatimes.com/markets/stocks/news/adani-ports-shares-rise-3-after-q2-results-why-did-jefferies-and-nomura-raise-target-prices/articleshow/135289609.cms
+https://economictimes.indiatimes.com/markets/stocks/news/adani-power-hal-vedanta-among-10-best-all-round-wealth-creators-in-5-years-up-to-99-cagr/slideshow/136698308.cms
+https://economictimes.indiatimes.com/markets/stocks/news/adani-power-oil-india-among-10-fastest-midcap-wealth-creators-over-5-years/slideshow/136696716.cms
 https://economictimes.indiatimes.com/markets/stocks/news/aegeus-technologies-shares-to-debut-today-gmp-signals-11-premium-ahead-of-bse-sme-listing/articleshow/133141246.cms
 https://economictimes.indiatimes.com/markets/stocks/news/aerospace-stock-aequs-plunges-19-after-q2-results-why-are-investors-worried/articleshow/135224407.cms
 https://economictimes.indiatimes.com/markets/stocks/news/akums-drugs-shares-rally-9-hit-52-week-high-after-q1-results-stock-up-67-ytd/articleshow/133094389.cms
@@ -4017,6 +4020,7 @@ https://www.livemint.com/market/inside-tesla-spacex-merger-plan-elon-musk-may-ga
 https://www.livemint.com/market/insider-trader-pleads-guilty-after-20-million-haul-on-ge-deal-11796771627443.html
 https://www.livemint.com/market/ipo-2026-public-markets-nse-bse-dollar-11795075320884.html
 https://www.livemint.com/market/ipo-lock-in-expiry-35-billion-in-shares-set-to-unlock-across-116-companies-jio-nse-zetwerk-in-focus-11794289275423.html
+https://www.livemint.com/market/ipo-rush-next-week-carlsberg-india-svatantra-microfin-among-8-companies-launching-public-issues-11797175144297.html
 https://www.livemint.com/market/ipo-who-really-owns-jio-platforms-reliance-doesnt-own-100-meta-google-7-others-are-major-shareholders-drhp-data-11791786878913.html
 https://www.livemint.com/market/ipo/10-ipos-available-for-subscription-today-which-shows-most-potential-for-listing-gains-check-latest-ipo-gmp-11788932256722.html
 https://www.livemint.com/market/ipo/abh-healthcare-ipo-day-3-issue-booked-83-so-far-check-gmp-issue-details-11787720403740.html
@@ -5444,6 +5448,7 @@ https://www.livemint.com/market/stock-market-news/iifl-finance-share-price-nbfc-
 https://www.livemint.com/market/stock-market-news/independence-day-2026-bel-to-beml-ganesh-dongre-of-anand-rathi-recommends-these-four-stocks-to-buy-11786767806447.html
 https://www.livemint.com/market/stock-market-news/india-defence-stocks-rally-west-asia-conflict-next-leg-orders-or-execution-indigenization-procurement-11784518899336.html
 https://www.livemint.com/market/stock-market-news/india-stock-market-shares-nse-bse-nifty-sensex-crude-oil-forex-fii-equities-jio-ipo-reliance-11793364836080.html
+https://www.livemint.com/market/stock-market-news/indiacanada-massive-us-50-bn-trade-deal-jewellery-pharma-among-6-sectors-to-benefit-most-list-top-stocks-to-watch-11797165236028.html
 https://www.livemint.com/market/stock-market-news/indian-overseas-bank-share-price-rise-3-after-q1-results-2026-do-you-own-11784540084175.html
 https://www.livemint.com/market/stock-market-news/indian-shares-may-open-higher-as-foreign-inflows-lower-oil-prices-aid-sentiment-11795573521883.html
 https://www.livemint.com/market/stock-market-news/indian-shares-may-open-marginally-lower-after-fed-rate-hike-11796869460532.html
