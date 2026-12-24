@@ -53,6 +53,7 @@ https://economictimes.indiatimes.com/markets/bonds/india-bonds-fall-as-oil-tops-
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-flat-as-oil-prices-shrug-off-us-curbs-on-iran/articleshow/133498039.cms
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-give-up-gains-as-high-oil-prices-weigh/articleshow/135211224.cms
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-hang-tight-before-supply-as-oil-stalls/articleshow/133397733.cms
+https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-debt-supply-oil-led-caution/articleshow/137003672.cms
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-hemmed-in-by-oil-worries-ahead-of-inflation-data/articleshow/133174882.cms
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-inch-higher-as-oil-steadies-ahead-of-rbi-verdict/articleshow/136149265.cms
 https://economictimes.indiatimes.com/markets/bonds/india-bonds-india-bonds-cling-to-range-as-traders-parse-oil-risk/articleshow/133341539.cms
@@ -293,6 +294,7 @@ https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-
 https://economictimes.indiatimes.com/markets/commodities/news/gold-steadies-heads-for-third-straight-weekly-gain/articleshow/133390749.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-steady-heads-for-weekly-gain-as-markets-await-fed-signals/articleshow/136206965.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-fed-rate-decision-looms/articleshow/136577533.cms
+https://economictimes.indiatimes.com/markets/commodities/news/gold-subdued-as-us-inflation-data-fuels-fed-rate-hike-bets/articleshow/137000720.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-ticks-lower-ahead-of-us-inflation-data/articleshow/136145643.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-touches-highest-level-since-mid-may-as-buying-momentum-builds/articleshow/133487101.cms
 https://economictimes.indiatimes.com/markets/commodities/news/gold-treads-water-ahead-of-fed-warshs-jackson-hole-speech/articleshow/133580950.cms
@@ -354,6 +356,7 @@ https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-se
 https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-september-14-crude-oil-jumps-3-to-near-108/barrel-as-middle-east-tensions-escalate-what-are-analysts-warning/articleshow/134230842.cms
 https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-september-3-crude-oil-flat-at-96-as-traders-weigh-fresh-us-iran-attacks-what-are-experts-saying/articleshow/133723351.cms
 https://economictimes.indiatimes.com/markets/commodities/news/oil-price-today-september-8-crude-oil-at-97-as-simmering-tensions-raise-supply-worries-experts-weigh-in/articleshow/133903670.cms
+https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms
 https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-more-than-1-as-hopes-for-iran-ukraine-peace-talks-pressure-markets/articleshow/135752159.cms
 https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-edge-higher-as-houthi-attacks-on-riyadh-raise-supply-concerns/articleshow/136010331.cms
 https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan/articleshow/136967003.cms
@@ -1633,6 +1636,7 @@ https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-n
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-ongc-bpcl-share-price-19-august-2026/liveblog/133335256.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-swiggy-mm-share-price-08-september-2026/liveblog/133903417.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms
+https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-eicher-motors-share-price-24-december-2026/liveblog/137000374.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tcs-icici-bank-share-price-25-august-2026/liveblog/133486979.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-titan-sbi-share-price-10-august-2026/liveblog/133077460.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-voltas-cochin-shipward-share-price-17-august-2026/liveblog/133284863.cms
@@ -3119,6 +3123,7 @@ https://economictimes.indiatimes.com/markets/us-stocks/news/iren-shares-jump-16-
 https://economictimes.indiatimes.com/markets/us-stocks/news/israeli-stocks-fall-shekel-weakens-as-netanyahu-bloc-beats-election-forecasts/articleshow/135264785.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/jackson-hole-2026-what-to-expect-from-fed-chair-kevin-warsh-as-markets-stay-on-edge/articleshow/133567788.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/jackson-hole-2026-when-and-what-are-investors-expecting-from-fed-chair-kevin-warsh/articleshow/133498240.cms
+https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-jumps-over-1-as-ai-optimism-lifts-chip-stocks-exports-rise-16-7/articleshow/135081946.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/jewellery-firm-royal-chain-paints-maker-technopaints-file-papers-for-ipos-target-fundraise-of-rs-1500-cr/articleshow/134568689.cms
 https://economictimes.indiatimes.com/markets/us-stocks/news/jpmorgan-posts-rare-profit-miss-as-dealmaking-bond-trading-lose-momentum/articleshow/134918192.cms
@@ -3778,6 +3783,7 @@ https://www.livemint.com/market/commodities/gold-price-at-rs-1-30-lakh-ahead-of-
 https://www.livemint.com/market/commodities/gold-price-crash-puts-pledged-jewellery-at-risk-what-zerodha-warns-gold-loan-borrowers-about-as-jewellery-auctions-rise-11796368043803.html
 https://www.livemint.com/market/commodities/gold-price-drops-1-silver-rates-crash-over-2-on-mcx-as-inflation-fears-rate-hike-concerns-revive-11783912345951.html
 https://www.livemint.com/market/commodities/gold-price-fall-banks-seek-sudden-margin-payments-from-gold-loan-borrowers-as-ltv-limits-breached-11796479006638.html
+https://www.livemint.com/market/commodities/gold-price-forecast-bullion-heads-for-weekly-loss-is-the-worst-over-or-another-crash-coming-before-2026-ends-outlook-11798090869414.html
 https://www.livemint.com/market/commodities/gold-price-forecast-can-bullion-rally-to-rs-1-36-lakh-10g-after-us-fed-rate-hike-fxempire-identifies-3-upside-targets-11796899274060.html
 https://www.livemint.com/market/commodities/gold-price-forecast-can-it-recover-after-worst-year-since-2013-kitco-expert-says-patience-is-your-best-trade-right-now-11797400211857.html
 https://www.livemint.com/market/commodities/gold-price-forecast-can-mcx-gold-reclaim-1-50-lakh-or-fall-towards-1-lakh-after-us-fed-meeting-experts-views-11796738864467.html
@@ -5198,6 +5204,7 @@ https://www.livemint.com/market/stock-market-news/bonus-stock-split-bound-bosch-
 https://www.livemint.com/market/stock-market-news/borosil-renewables-entry-into-the-solar-rooftop-sector-a-significant-positive-shares-may-see-an-upswing-say-experts-11789552595550.html
 https://www.livemint.com/market/stock-market-news/borosil-shares-skyrocket-16-after-strong-q2-results-is-it-time-to-book-profits-target-price-stop-loss-here-11793335910559.html
 https://www.livemint.com/market/stock-market-news/bosch-bonus-issue-stock-split-1-share-to-become-20-after-38-rally-in-one-year-check-ratio-record-date-returns-11794135227568.html
+https://www.livemint.com/market/stock-market-news/bosch-shares-crash-6-after-bonus-shares-stock-split-record-date-opportunity-to-buy-or-wait-for-more-correction-11798085332663.html
 https://www.livemint.com/market/stock-market-news/bosch-shares-falls-3-after-stock-split-bonus-issue-q2-results-announcement-what-should-investors-do-11794201416845.html
 https://www.livemint.com/market/stock-market-news/bosch-stock-split-bonus-issue-2026-stock-hits-all-time-high-today-heres-record-date-returns-and-other-key-details-11796036416033.html
 https://www.livemint.com/market/stock-market-news/bpcl-q1-results-2026-live-bpcl-share-price-bpcl-q1-preview-psu-stock-omcs-crude-oil-price-bpcl-result-today-22-july-11784699167796.html
@@ -5281,6 +5288,7 @@ https://www.livemint.com/market/stock-market-news/cochin-shipyard-voltas-bel-tat
 https://www.livemint.com/market/stock-market-news/cognizant-ibm-salesforce-gain-up-to-13-after-accenture-s-upbeat-q4-results-lift-sentiment-11790868833081.html
 https://www.livemint.com/market/stock-market-news/concord-biotech-1-1-bonus-issue-jhunjhunwala-family-backed-pharma-stock-gains-50-in-6-months-check-record-date-detail-11790165743583.html
 https://www.livemint.com/market/stock-market-news/concord-biotech-bonus-issue-sparks-rally-pharma-stock-jumps-6-on-maiden-share-reward-top-things-to-know-11789984107486.html
+https://www.livemint.com/market/stock-market-news/corporate-actions-today-two-stocks-turn-ex-bonus-ex-rights-on-december-24-check-details-11798084900996.html
 https://www.livemint.com/market/stock-market-news/crash-suzlon-energy-share-price-stock-tanks-10-to-52-week-low-after-weak-q2-results-2026-buy-or-avoid-target-price-11793334115728.html
 https://www.livemint.com/market/stock-market-news/crisil-shareholders-alerts-rs-17-per-share-dividend-record-date-announced-in-q2-results-stock-gained-7-in-2-weeks-11792841666173.html
 https://www.livemint.com/market/stock-market-news/crude-oil-above-100-us-election-uncertainty-will-global-factors-keep-sensex-nifty-50-under-pressure-experts-decode-11792654365472.html
@@ -5609,6 +5617,7 @@ https://www.livemint.com/market/stock-market-news/hero-motors-share-price-jumps-
 https://www.livemint.com/market/stock-market-news/hero-motors-shares-3-back-to-back-upper-circuits-stock-jumps-46-from-ipo-issue-price-should-you-buy-11793250285220.html
 https://www.livemint.com/market/stock-market-news/hero-motors-shares-hit-5-lower-circuit-stock-still-up-42-from-ipo-price-check-key-support-level-11792651819533.html
 https://www.livemint.com/market/stock-market-news/hfcl-demerger-multibagger-return-of-163-in-2026-company-to-split-into-two-firms-check-share-swap-ratio-11796874187427.html
+https://www.livemint.com/market/stock-market-news/hfcl-demerger-news-promoter-group-entity-buys-more-shares-ahead-of-spin-off-check-latest-shareholding-11798083227627.html
 https://www.livemint.com/market/stock-market-news/hfcl-shares-jump-277-in-2026-ahead-of-reliance-jio-ipo-nuvama-says-buy-rating-check-target-price-and-jio-connection-11792172068819.html
 https://www.livemint.com/market/stock-market-news/high-dividend-it-stock-hdfc-securities-sees-17-return-calls-it-indias-highest-quality-it-growth-engine-do-you-own-11797488532134.html
 https://www.livemint.com/market/stock-market-news/high-dividend-low-price-4-stocks-under-rs-200-with-high-yield-iocl-ptc-india-central-bank-ptl-enterprises-11792860259451.html
@@ -5680,6 +5689,7 @@ https://www.livemint.com/market/stock-market-news/indian-oil-dividend-2026-ioc-b
 https://www.livemint.com/market/stock-market-news/indian-oil-dividend-announcement-next-week-check-psu-stock-dividend-yield-past-payout-record-date-trends-stock-return-11797669511382.html
 https://www.livemint.com/market/stock-market-news/indian-overseas-bank-share-price-rise-3-after-q1-results-2026-do-you-own-11784540084175.html
 https://www.livemint.com/market/stock-market-news/indian-shares-may-open-higher-as-foreign-inflows-lower-oil-prices-aid-sentiment-11795573521883.html
+https://www.livemint.com/market/stock-market-news/indian-shares-may-open-lower-as-us-inflation-data-reinforces-fed-rate-hike-bets-11798080552518.html
 https://www.livemint.com/market/stock-market-news/indian-shares-may-open-marginally-lower-after-fed-rate-hike-11796869460532.html
 https://www.livemint.com/market/stock-market-news/indian-shares-on-track-for-muted-open-as-oil-concerns-persist-fed-in-focus-11792981672692.html
 https://www.livemint.com/market/stock-market-news/indian-shares-seen-higher-as-oil-slides-fed-in-focus-11796697090196.html
@@ -5743,6 +5753,7 @@ https://www.livemint.com/market/stock-market-news/ipo-gmps-compared-shah-investo
 https://www.livemint.com/market/stock-market-news/ipo-jackpots-of-2026-5-ipos-that-rewarded-investors-with-465-return-indo-mim-accretion-nutraveda-to-devson-catalyst-11796998220812.html
 https://www.livemint.com/market/stock-market-news/ipo-listing-this-robotics-firms-shares-jump-83-in-exchange-debut-3-indian-stocks-to-watch-returns-other-details-11794476907037.html
 https://www.livemint.com/market/stock-market-news/ipo-listings-share-price-today-tonbo-imaging-vs-zetwerk-vs-bonfiglioli-vs-sahajanand-who-won-debut-race-on-nse-bse-11792733810920.html
+https://www.livemint.com/market/stock-market-news/ipo-listings-today-carlsberg-india-vs-ujin-pharma-vs-hotel-polo-towers-vs-appl-containers-check-debut-price-gains-11798087735970.html
 https://www.livemint.com/market/stock-market-news/ipo-listings-today-lalbaba-engineering-vs-social-worth-technologies-gains-discount-vs-share-price-band-whats-next-11797494213128.html
 https://www.livemint.com/market/stock-market-news/ipo-listings-today-oyo-vs-atomberg-technologies-check-gains-discount-share-price-band-buy-sell-or-hold-11797574757305.html
 https://www.livemint.com/market/stock-market-news/ipo-listings-today-veritas-finance-vs-incred-holdings-check-gains-discount-vs-share-price-band-buy-sell-or-hold-11797406869125.html
@@ -6284,6 +6295,7 @@ https://www.livemint.com/market/stock-market-news/rs-94-dividend-declared-after-
 https://www.livemint.com/market/stock-market-news/rs-94-share-dividend-stock-alert-last-chance-to-buy-today-for-the-special-and-interim-benefit-check-payment-date-11788506428351.html
 https://www.livemint.com/market/stock-market-news/rupee-opens-25-paise-higher-at-95-14-against-us-dollar-amid-easing-crude-oil-prices-11785728096824.html
 https://www.livemint.com/market/stock-market-news/rupee-opens-6-paise-lower-at-95-28-against-us-dollar-amid-spike-in-crude-oil-prices-11786073687343.html
+https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-railway-psu-board-meeting-today-to-announce-amount-fix-record-date-11798079817945.html
 https://www.livemint.com/market/stock-market-news/rvnl-dividend-2026-stock-with-over-400-returns-in-5-yrs-fixed-board-meeting-date-to-announce-amount-check-record-date-11797924790794.html
 https://www.livemint.com/market/stock-market-news/rvnl-q1-results-net-profit-up-18-yoy-to-159-crore-revenue-climbs-nearly-11-yoy-11786439719190.html
 https://www.livemint.com/market/stock-market-news/rvnl-vs-irfc-vs-ircon-vs-irctc-which-railway-stock-to-buy-after-q1-results-2026-11786761714978.html
@@ -6639,6 +6651,7 @@ https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-swig
 https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-power-bajaj-finance-hal-irctc-shares-in-focus-on-thursday-12-november-full-list-11794447178928.html
 https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-apl-apollo-tubes-maruti-suzuki-rvnl-waaree-energies-17-others-in-focus-11795399384907.html
 https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tata-steel-dr-reddys-tvs-motor-paras-defence-iex-and-10-others-in-focus-on-4-december-11796352735281.html
+https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-tcs-bel-eicher-motors-shares-in-focus-on-thursday-dec-24-full-list-here-11798075097014.html
 https://www.livemint.com/market/stock-market-news/top-stocks-to-watch-today-wipro-black-box-bhel-vedanta-oil-g-shares-in-focus-on-monday-14-dec-full-list-11797212253373.html
 https://www.livemint.com/market/stock-market-news/transrail-lighting-shares-jump-10-rs-927-crore-order-wins-990-mw-solar-deal-in-focus-what-investors-should-know-11792551483283.html
 https://www.livemint.com/market/stock-market-news/trent-q1-results-2026-net-profit-rises-22-yoy-to-518-crore-revenue-up-18-11786004405089.html
