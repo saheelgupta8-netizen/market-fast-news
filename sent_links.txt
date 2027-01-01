@@ -130,6 +130,7 @@ https://economictimes.indiatimes.com/markets/bonds/oil-slide-hands-indias-10-yea
 https://economictimes.indiatimes.com/markets/bonds/oil-slide-treasury-strength-boost-indian-bonds/articleshow/135527698.cms
 https://economictimes.indiatimes.com/markets/bonds/oil-spike-jolts-indian-bonds-10-year-yield-hits-three-week-high/articleshow/132391105.cms
 https://economictimes.indiatimes.com/markets/bonds/oil-us-treasuries-prop-up-indian-bonds/articleshow/135203917.cms
+https://economictimes.indiatimes.com/markets/bonds/oil-us-yield-surge-to-weigh-on-india-bonds-at-2027-start/articleshow/137214913.cms
 https://economictimes.indiatimes.com/markets/bonds/persistent-systems-to-raise-rs-6000-crore-via-ncds-for-nagarro-deal/articleshow/135285377.cms
 https://economictimes.indiatimes.com/markets/bonds/rbi-bond-sales-fx-intervention-help-halve-indias-cash-overhang/articleshow/134408593.cms
 https://economictimes.indiatimes.com/markets/bonds/rbi-dg-asks-primary-dealers-to-bid-responsibly-in-g-sec-underwriting-auctions/articleshow/136125661.cms
@@ -567,6 +568,7 @@ https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slides-past-
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-snaps-eight-day-rally-as-oil-climbs-to-highest-since-may/articleshow/135115702.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-snaps-losing-streak-on-rbi-support-oil-retreat/articleshow/134347574.cms
+https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-as-oil-firms-buy-dollars/articleshow/133046429.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-steady-goldman-sees-appeal-as-hedge-against-global-growth-worries/articleshow/136720899.cms
 https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-strengthens-to-95-41-after-oil-cools/articleshow/133526951.cms
@@ -605,6 +607,7 @@ https://economictimes.indiatimes.com/markets/forex/rupee-hits-one-month-low-as-r
 https://economictimes.indiatimes.com/markets/forex/rupee-hits-two-month-low-breaches-96/usd-mark-as-oil-worries-deepen/articleshow/134555591.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-jumps-177-paise-in-2-days-against-dollar-after-rbis-strong-defence-before-rs-97-goal-post-what-lies-ahead/articleshow/134910145.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-languishes-at-six-week-low-ahead-of-fed-outcome-rbi-limits-losses/articleshow/134284941.cms
+https://economictimes.indiatimes.com/markets/forex/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/articleshow/137214900.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-retreats-goldman-calls-it-a-port-of-stability-in-ai-storm/articleshow/136092977.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms
 https://economictimes.indiatimes.com/markets/forex/rupee-rises-as-oil-slips-from-six-month-high/articleshow/135517334.cms
@@ -1590,6 +1593,7 @@ https://economictimes.indiatimes.com/markets/stocks/earnings/sbi-q2-results-stan
 https://economictimes.indiatimes.com/markets/stocks/earnings/siemens-q1-results-net-profit-declines-18-to-rs-343-crore/articleshow/133150416.cms
 https://economictimes.indiatimes.com/markets/stocks/earnings/siemens-q2-results-profit-grows-5-to-rs-504-crore/articleshow/135605589.cms
 https://economictimes.indiatimes.com/markets/stocks/earnings/sobha-ltd-q1-results-profit-jumps-over-3-fold-to-rs-51-crore-revenue-rises-to-rs-1330-crore/articleshow/132516958.cms
+https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms
 https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-posts-rs-1843-crore-net-loss-in-fy26-revenue-falls-12-yoy/articleshow/136495774.cms
 https://economictimes.indiatimes.com/markets/stocks/earnings/sterlite-tech-q1-results-profit-skyrockets-870-yoy-to-rs-197-crore-as-ai-data-centre-orders-lift-earnings/articleshow/132602426.cms
 https://economictimes.indiatimes.com/markets/stocks/earnings/sterlite-technologies-q2-results-profit-surges-12817-yoy-to-rs-517-crore-revenue-jumps-145/articleshow/135140910.cms
@@ -1655,6 +1659,7 @@ https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-n
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-coal-india-sail-share-price-10-december-2026/liveblog/136608534.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-green-share-price-19-november-2026/liveblog/135975324.cms
+https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-tata-group-share-price-01-december-2026/liveblog/136311208.cms
 https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hyundai-motors-bse-share-price-20-august-2026/liveblog/133361962.cms
@@ -1989,6 +1994,7 @@ https://economictimes.indiatimes.com/markets/stocks/news/gold-prices-fall-rs-200
 https://economictimes.indiatimes.com/markets/stocks/news/gold-prices-fall-rs-2100/10-gram-after-2-days-silver-down-rs-1500/kg-ahead-of-us-payrolls-data-important-levels-for-today/articleshow/133752723.cms
 https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-plunge-up-to-3-as-oil-surge-rate-hike-bets-trigger-sell-off-what-lies-ahead/articleshow/134542705.cms
 https://economictimes.indiatimes.com/markets/stocks/news/gold-silver-prices-tank-30-from-all-time-peak-in-2026-but-indian-gold-etfs-buck-the-global-trend-heres-why/slideshow/136791230.cms
+https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms
 https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-backs-d-street-debutante-shiprocket-buys-over-40-lakh-shares/articleshow/133351802.cms
 https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-bnp-paribas-divest-over-68-lakh-bse-shares-worth-rs-2186-crore-ahead-of-nifty-50-inclusion/articleshow/134573364.cms
 https://economictimes.indiatimes.com/markets/stocks/news/goldman-sachs-identifies-42-indian-stocks-riding-ai-build-out/articleshow/134553363.cms
@@ -2613,6 +2619,7 @@ https://economictimes.indiatimes.com/markets/stocks/news/trumps-tariff-tantrums-
 https://economictimes.indiatimes.com/markets/stocks/news/ultratech-cement-shares-in-focus-as-brokerages-revise-target-prices-after-q2-results-what-citi-nomura-jefferies-say/articleshow/135081591.cms
 https://economictimes.indiatimes.com/markets/stocks/news/up-to-290-gains-sbi-federal-bank-make-massive-windfall-as-arcils-rs-733-crore-ipo-hits-d-street/articleshow/133734474.cms
 https://economictimes.indiatimes.com/markets/stocks/news/up-to-407-returns-12-recently-listed-stocks-turn-multibaggers-as-nifty-ipo-index-hits-52-week-high/articleshow/133556049.cms
+https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms
 https://economictimes.indiatimes.com/markets/stocks/news/us-fed-action-oil-swings-to-test-bullion-as-traders-eye-west-asia-risks-analysts/articleshow/132640441.cms
 https://economictimes.indiatimes.com/markets/stocks/news/us-fed-opens-two-day-meeting-with-markets-expecting-rate-hold/articleshow/135238252.cms
 https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms
@@ -4246,6 +4253,7 @@ https://www.livemint.com/market/indian-shares-seen-opening-higher-after-3-sessio
 https://www.livemint.com/market/indian-shares-seen-opening-lower-as-high-oil-prices-fuel-inflation-worries-11792639503940.html
 https://www.livemint.com/market/indian-shares-set-to-extend-gains-on-strong-foreign-flows-us-tariffs-in-focus-11795662523778.html
 https://www.livemint.com/market/indian-shares-set-to-open-higher-as-oil-eases-rbi-moves-to-support-rupee-11791772076373.html
+https://www.livemint.com/market/indian-shares-to-open-lower-as-mideast-worries-push-oil-above-90-11798771479402.html
 https://www.livemint.com/market/indian-stocks-set-for-pullback-after-sharp-rally-on-oil-slide-foreign-inflows-11793932289845.html
 https://www.livemint.com/market/indias-oil-buyers-may-cut-russia-cargoes-as-us-risk-rises-11790050687457.html
 https://www.livemint.com/market/inside-tesla-spacex-merger-plan-elon-musk-may-gain-massive-110-bn-from-a-3-5-trn-deal-but-what-will-shareholders-get-11792651804564.html
@@ -4900,6 +4908,7 @@ https://www.livemint.com/market/mark-to-market/bharat-forge-share-price-q1-resul
 https://www.livemint.com/market/mark-to-market/bhel-in-the-driver-s-seat-after-solid-q1-profitability-and-execution-11784273883780.html
 https://www.livemint.com/market/mark-to-market/bhel-share-price-order-inflows-q2fy27-11792050789670.html
 https://www.livemint.com/market/mark-to-market/bosch-share-price-stock-split-bonus-issue-record-date-11796108860818.html
+https://www.livemint.com/market/mark-to-market/central-banks-gold-buying-2027-gold-prices-india-world-gold-council-11798704953310.html
 https://www.livemint.com/market/mark-to-market/chalet-hotels-growth-plan-fy31-athiva-expansion-11795501814725.html
 https://www.livemint.com/market/mark-to-market/dr-lal-pathlabs-share-price-dr-lal-pathlabs-sn-genelab-deal-genomics-11790581986691.html
 https://www.livemint.com/market/mark-to-market/falling-gold-prices-market-recover-11797150363184.html
@@ -5375,6 +5384,7 @@ https://www.livemint.com/market/stock-market-news/ceigall-india-bags-rs-705-cror
 https://www.livemint.com/market/stock-market-news/ceigall-india-secures-another-road-project-in-arunachal-pradesh-worth-rs-274-crore-11787142718734.html
 https://www.livemint.com/market/stock-market-news/chemical-stock-under-rs-200-shalimar-paints-denies-ed-raid-rumours-multibagger-stock-soars-227-from-52-week-low-11798027132485.html
 https://www.livemint.com/market/stock-market-news/chennai-petroleum-vs-mrpl-which-psu-refinery-stock-wins-on-q2-profit-revenue-dividends-experts-weigh-in-on-outlook-11792771887198.html
+https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html
 https://www.livemint.com/market/stock-market-news/cipla-q1-results-2026-profit-falls-39-yoy-to-789-05-crore-11784795719956.html
 https://www.livemint.com/market/stock-market-news/circuittocircuit-stock-sc-agrotech-declares-4-5-bonus-1-10-stock-split-dividend-update-record-date-other-details-11794564352785.html
 https://www.livemint.com/market/stock-market-news/circuittocircuit-stock-sc-agrotech-finds-no-seller-for-21-days-in-a-row-bonus-stock-split-dividend-record-date-11795694308081.html
@@ -5453,6 +5463,7 @@ https://www.livemint.com/market/stock-market-news/dividend-bonus-issue-rights-is
 https://www.livemint.com/market/stock-market-news/dividend-bonus-split-buyback-in-november-coal-india-hul-infosys-power-grid-among-key-corporate-actions-list-11793522441142.html
 https://www.livemint.com/market/stock-market-news/dividend-bonus-split-buyback-spin-off-in-october-tcs-nmdc-ptc-india-jsw-dulux-among-key-corporate-actions-list-11790925015237.html
 https://www.livemint.com/market/stock-market-news/dividend-bonus-split-last-chance-to-buy-today-ahead-of-record-date-techm-irfc-ltm-payout-ratio-other-details-11792604841012.html
+https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html
 https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-can-fin-homes-vedanta-aluminium-metal-details-11798512838855.html
 https://www.livemint.com/market/stock-market-news/dividend-buyback-rights-issue-record-date-nov-25-zee-vraj-iron-bonlon-and-more-5-stocks-to-turn-ex-date-tomorrow-11795491976798.html
 https://www.livemint.com/market/stock-market-news/dividend-buyback-stock-split-next-week-vedanta-aluminium-indian-oil-rvnl-among-8-stocks-to-watch-record-dates-11798170094167.html
@@ -6565,6 +6576,7 @@ https://www.livemint.com/market/stock-market-news/smallcap-stock-mold-tek-packag
 https://www.livemint.com/market/stock-market-news/smallcap-stock-shows-resilience-against-stock-market-crash-experts-hint-at-strong-q2-results-2026-should-you-buy-11792668429342.html
 https://www.livemint.com/market/stock-market-news/smallcap-stock-split-alert-4-shares-ready-for-action-in-october-2026-check-record-dates-ratios-and-performance-11790837881730.html
 https://www.livemint.com/market/stock-market-news/smallcap-stock-standard-engineering-close-to-life-time-high-after-q1-results-2026-jumps-3-in-opening-bell-11786078442371.html
+https://www.livemint.com/market/stock-market-news/smallcap-stock-under-150-bajel-projects-skyrockets-14-on-new-order-worth-350-crore-should-you-buy-sell-or-hold-11798786323279.html
 https://www.livemint.com/market/stock-market-news/smallcap-stock-under-50-tiger-logistics-jumps-4-after-rbi-compounding-order-11787038734049.html
 https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-100-aastha-spintex-declares-bonus-shares-record-date-share-hits-10-upper-circuit-11790059307842.html
 https://www.livemint.com/market/stock-market-news/smallcap-stock-under-rs-50-elitecon-international-shares-jump-11-despite-stock-market-crash-amid-us-iran-war-jitters-11784523516505.html
@@ -6867,6 +6879,7 @@ https://www.livemint.com/market/stock-market-news/up-over-65-from-ipo-price-in-j
 https://www.livemint.com/market/stock-market-news/upcoming-bonus-issue-and-reverse-stock-split-record-dates-next-week-dec-14-18-shreeji-global-and-mittal-lifestyle-11797047874651.html
 https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-issue-stock-split-record-dates-next-week-dec-21-24-gail-bosch-and-bambino-agro-industries-11797652383581.html
 https://www.livemint.com/market/stock-market-news/upcoming-dividend-bonus-rights-record-date-next-week-9-13-nov-dabur-rites-concor-hul-ongc-emami-among-others-11794037826095.html
+https://www.livemint.com/market/stock-market-news/upcoming-dividend-buyback-split-in-january-2027-tcs-sheetal-cool-products-shukra-medtech-more-check-record-dates-11798785769204.html
 https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-bonus-record-dates-in-december-just-3-stocks-have-record-dates-left-in-2026-do-you-own-11796972826590.html
 https://www.livemint.com/market/stock-market-news/upcoming-dividend-split-rights-issue-record-dates-next-week-nov-23-27-pashupati-cotspin-zee-ent-varvee-and-more-11795245232145.html
 https://www.livemint.com/market/stock-market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-patanjali-foods-jojo-ckk-retail-more-11796444162199.html
@@ -7003,6 +7016,8 @@ https://www.livemint.com/market/stock-market-news/vodafone-idea-share-price-exte
 https://www.livemint.com/market/stock-market-news/vodafone-idea-shares-up-20-in-6-months-will-q2-results-2026-fuel-this-rally-experts-views-target-price-stoploss-11792642677847.html
 https://www.livemint.com/market/stock-market-news/vrl-logistics-shares-surge-14-to-52-week-high-as-q2-pat-doubles-up-40-from-year-low-check-results-buyback-details-11793678795009.html
 https://www.livemint.com/market/stock-market-news/waaree-energies-share-price-joindre-capital-initiates-coverage-check-target-rationale-upside-returns-11790053473712.html
+https://www.livemint.com/market/stock-market-news/waaree-energies-vs-acme-solar-vs-vikram-solar-best-solar-stock-to-buy-govt-notifies-pm-surya-sarovar-yojana-pmssy-11798791874743.html
+https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html
 https://www.livemint.com/market/stock-market-news/wakefit-innovations-share-price-down-29-from-ipo-price-can-the-stock-bounce-back-incred-sees-35-upside-target-11794830128421.html
 https://www.livemint.com/market/stock-market-news/wall-street-advances-on-iran-deal-hopes-spacex-and-amd-dip-11785937674365.html
 https://www.livemint.com/market/stock-market-news/wall-street-cheers-us-midterm-results-as-dow-jones-jumps-1300-points-amazon-apple-microsoft-among-top-gainers-11793807617877.html
@@ -7039,6 +7054,7 @@ https://www.livemint.com/market/stock-market-news/why-did-rr-kabel-share-rally-8
 https://www.livemint.com/market/stock-market-news/why-gokaldas-exports-shares-will-be-in-top-focus-tomorrow-what-it-said-in-exchange-filing-stock-down-over-5-in-5-days-11794295409461.html
 https://www.livemint.com/market/stock-market-news/why-incred-holdings-shares-jumped-14-in-2nd-session-gained-22-over-ipo-price-should-investors-book-profit-or-wait-11797480501989.html
 https://www.livemint.com/market/stock-market-news/why-is-pearl-global-share-price-rising-today-apparel-stock-hits-52-week-high-post-q2-results-dividend-record-date-ahea-11794197456663.html
+https://www.livemint.com/market/stock-market-news/why-is-swiggy-share-price-falling-today-stock-falls-8-as-rival-zepto-makes-key-ipo-move-key-details-to-know-11798794756994.html
 https://www.livemint.com/market/stock-market-news/why-is-the-stock-market-down-today-sensex-drops-over-600-points-nifty-drops-below-22-400-top-3-reasons-explained-11792987126766.html
 https://www.livemint.com/market/stock-market-news/why-is-waaree-energies-share-price-falling-today-solar-stock-crashes-8-36-hits-52-week-low-after-pm-surya-ghar-update-11797593514504.html
 https://www.livemint.com/market/stock-market-news/why-kpi-green-energy-waaree-energies-shares-are-rising-today-over-5-jump-amid-post-diwali-sensex-nifty-fireworks-11794375321435.html
